@@ -1,0 +1,701 @@
+order_id,order_date,customer_id,customer_name,city,category,product_name,quantity,unit_price,discount,payment_method
+1,2024-05-01,C042,Ayan,Aktau,Electronics,Monitor,4,15267,0.15,Kaspi QR
+2,2024-02-01,C082,Asel,Karaganda,Clothes,Sneakers,5,41256,0.0,Cash
+3,2024-05-14,C007,Anel,Shymkent,Electronics,Monitor,1,41057,0.05,Card
+4,2024-06-26,C041,Madina,Semey,Electronics,Keyboard,3,32391,0.1,Card
+5,2024-06-23,C095,Dana,Shymkent,Beauty,Lipstick,3,46303,0.05,Kaspi QR
+6,2024-03-28,C012,Madina,Almaty,Beauty,Perfume,1,19583,0.15,Cash
+7,2024-06-14,C118,Dana,Aktau,Clothes,T-shirt,4,2399,0.15,Cash
+8,2024-02-11,C044,Aliya,Aktau,Home,Cup,3,19617,0.0,Card
+9,2024-01-31,C083,Aigerim,Karaganda,Clothes,Jeans,4,23780,0.05,Card
+10,2024-05-03,C057,Asel,Semey,Food,Coffee,2,49934,0.05,Card
+11,2024-04-28,C041,Dias,Karaganda,Food,Tea,1,5173,0.05,Cash
+12,2024-05-18,C115,Ayan,Astana,Beauty,Shampoo,1,16549,0.0,Card
+13,2024-05-21,C097,Ruslan,Karaganda,Food,Chocolate,2,15050,0.0,Kaspi QR
+14,2024-05-19,C018,Ruslan,Karaganda,Home,Blanket,3,29567,0.15,Kaspi QR
+15,2024-01-20,C067,Nurbek,Astana,Electronics,Keyboard,4,11056,0.0,Kaspi QR
+16,2024-01-16,C023,Alibek,Shymkent,Electronics,Monitor,5,31610,0.0,Kaspi QR
+17,2024-04-27,C068,Sanzhar,Astana,Electronics,Headphones,4,7711,0.0,Kaspi QR
+18,2024-04-05,C092,Madi,Karaganda,Food,Juice,1,32891,0.15,Card
+19,2024-03-26,C112,Madina,Almaty,Clothes,Jeans,5,31725,0.15,Cash
+20,2024-03-30,C067,Sanzhar,Astana,Food,Tea,3,22202,0.05,Card
+21,2024-04-19,C008,Asel,Semey,Food,Juice,5,45376,0.1,Card
+22,2024-02-12,C031,Alibek,Karaganda,Beauty,Cream,4,46775,0.15,Cash
+23,2024-02-26,C114,Aigerim,Semey,Clothes,Jeans,3,35795,0.05,Kaspi QR
+24,2024-02-28,C003,Arman,Shymkent,Home,Table,3,11344,0.0,Kaspi QR
+25,2024-06-09,C049,Dana,Almaty,Beauty,Lipstick,2,44207,0.1,Card
+26,2024-02-02,C082,Dana,Shymkent,Clothes,Jeans,1,45433,0.15,Card
+27,2024-02-10,C094,Ayan,Karaganda,Clothes,Jeans,5,17001,0.0,Cash
+28,2024-03-15,C044,Aliya,Almaty,Electronics,Mouse,3,39391,0.0,Card
+29,2024-05-31,C084,Nurbek,Astana,Home,Blanket,1,4251,0.1,Cash
+30,2024-04-15,C027,Asel,Aktau,Food,Juice,1,49915,0.05,Cash
+31,2024-02-09,C120,Sanzhar,Almaty,Food,Coffee,3,45440,0.15,Cash
+32,2024-05-18,C118,Nurbek,Semey,Beauty,Soap,2,5309,0.15,Card
+33,2024-04-30,C009,Sanzhar,Semey,Electronics,Headphones,1,30802,0.0,Card
+34,2024-01-08,C039,Madina,Semey,Clothes,Sneakers,4,42242,0.1,Card
+35,2024-03-07,C004,Dias,Aktau,Beauty,Soap,3,11320,0.05,Kaspi QR
+36,2024-06-02,C004,Alibek,Karaganda,Clothes,Sneakers,5,31723,0.0,Kaspi QR
+37,2024-03-03,C044,Aliya,Aktau,Home,Cup,4,36525,0.1,Kaspi QR
+38,2024-04-26,C041,Alibek,Aktau,Food,Coffee,3,44524,0.15,Card
+39,2024-03-30,C023,Dana,Aktau,Food,Cookies,3,5431,0.1,Card
+40,2024-04-19,C079,Erke,Karaganda,Home,Chair,4,21297,0.1,Kaspi QR
+41,2024-05-23,C021,Ruslan,Semey,Electronics,Headphones,3,49954,0.1,Kaspi QR
+42,2024-04-25,C071,Alibek,Karaganda,Beauty,Cream,1,35838,0.05,Kaspi QR
+43,2024-05-24,C109,Dana,Semey,Food,Juice,4,40291,0.0,Cash
+44,2024-03-05,C113,Ayan,Almaty,Clothes,Jeans,4,17633,0.05,Cash
+45,2024-06-10,C114,Arman,Almaty,Beauty,Perfume,3,41007,0.05,Cash
+46,2024-05-09,C096,Ayan,Shymkent,Food,Chocolate,5,28609,0.15,Kaspi QR
+47,2024-01-03,C046,Aigerim,Astana,Electronics,Mouse,3,25678,0.0,Card
+48,2024-02-16,C042,Ayan,Astana,Electronics,Headphones,5,19892,0.0,Card
+49,2024-01-06,C076,Arman,Semey,Beauty,Lipstick,1,5126,0.0,Kaspi QR
+50,2024-05-09,C048,Dias,Karaganda,Beauty,Soap,2,23396,0.15,Kaspi QR
+51,2024-06-26,C103,Erke,Almaty,Beauty,Shampoo,1,8558,0.15,Card
+52,2024-05-14,C010,Dias,Almaty,Food,Coffee,5,5678,0.0,Card
+53,2024-01-21,C097,Aigerim,Aktau,Food,Cookies,1,17027,0.0,Kaspi QR
+54,2024-03-27,C043,Nurbek,Semey,Home,Lamp,1,33091,0.0,Card
+55,2024-04-07,C004,Aigerim,Shymkent,Food,Chocolate,3,10275,0.1,Kaspi QR
+56,2024-06-20,C004,Madina,Aktau,Beauty,Perfume,4,47913,0.1,Cash
+57,2024-05-24,C094,Dias,Astana,Home,Lamp,5,17938,0.15,Kaspi QR
+58,2024-04-29,C112,Dias,Almaty,Clothes,Cap,2,29341,0.15,Cash
+59,2024-01-13,C061,Dias,Aktau,Electronics,Monitor,2,25306,0.15,Card
+60,2024-03-03,C029,Madina,Semey,Electronics,Mouse,5,37321,0.1,Kaspi QR
+61,2024-01-03,C060,Arman,Karaganda,Clothes,Jeans,3,31075,0.1,Kaspi QR
+62,2024-01-20,C057,Madina,Almaty,Beauty,Cream,1,39703,0.1,Kaspi QR
+63,2024-02-08,C063,Nurbek,Karaganda,Food,Coffee,1,12562,0.05,Kaspi QR
+64,2024-03-27,C114,Ayan,Semey,Clothes,Jeans,2,46998,0.0,Card
+65,2024-01-26,C071,Sanzhar,Astana,Clothes,Jeans,3,43735,0.05,Kaspi QR
+66,2024-04-02,C073,Nurbek,Semey,Food,Tea,5,7071,0.1,Card
+67,2024-04-16,C058,Ruslan,Semey,Food,Juice,5,47960,0.15,Cash
+68,2024-02-02,C112,Madi,Shymkent,Home,Chair,3,28292,0.15,Kaspi QR
+69,2024-04-12,C091,Ruslan,Shymkent,Beauty,Shampoo,1,22606,0.05,Cash
+70,2024-05-22,C099,Aigerim,Aktau,Electronics,Mouse,2,10553,0.1,Cash
+71,2024-04-08,C064,Erke,Aktau,Food,Cookies,5,5702,0.1,Cash
+72,2024-02-21,C039,Sanzhar,Astana,Food,Coffee,4,42247,0.1,Cash
+73,2024-06-27,C008,Erke,Astana,Food,Tea,5,33670,0.1,Kaspi QR
+74,2024-06-05,C092,Arman,Almaty,Clothes,Cap,4,7210,0.05,Kaspi QR
+75,2024-01-01,C006,Madina,Almaty,Clothes,Sneakers,5,21146,0.15,Kaspi QR
+76,2024-05-04,C119,Ayan,Karaganda,Food,Juice,5,14420,0.1,Card
+77,2024-01-11,C083,Madi,Shymkent,Beauty,Lipstick,5,36560,0.1,Cash
+78,2024-01-26,C068,Madina,Karaganda,Home,Chair,4,39344,0.15,Card
+79,2024-01-28,C087,Asel,Aktau,Electronics,USB Cable,2,24151,0.05,Kaspi QR
+80,2024-04-23,C118,Sanzhar,Almaty,Clothes,Sneakers,3,45054,0.0,Card
+81,2024-02-25,C115,Ayan,Astana,Home,Chair,4,11657,0.05,Kaspi QR
+82,2024-01-11,C097,Dana,Shymkent,Electronics,Headphones,2,47274,0.05,Card
+83,2024-02-11,C082,Nurbek,Shymkent,Home,Blanket,3,28741,0.05,Kaspi QR
+84,2024-05-28,C054,Dana,Shymkent,Beauty,Cream,3,37551,0.1,Card
+85,2024-06-21,C091,Sanzhar,Aktau,Beauty,Perfume,2,10968,0.15,Card
+86,2024-06-18,C046,Asel,Shymkent,Home,Cup,5,14269,0.05,Kaspi QR
+87,2024-06-19,C054,Alibek,Almaty,Home,Lamp,1,18620,0.1,Cash
+88,2024-06-21,C073,Sanzhar,Karaganda,Food,Chocolate,3,19187,0.15,Cash
+89,2024-03-13,C087,Dias,Shymkent,Food,Juice,4,3026,0.15,Cash
+90,2024-02-19,C023,Madi,Shymkent,Clothes,T-shirt,3,31756,0.15,Card
+91,2024-06-12,C073,Erke,Semey,Clothes,Jacket,4,42532,0.05,Cash
+92,2024-01-25,C041,Erke,Semey,Home,Table,1,9628,0.0,Cash
+93,2024-06-27,C020,Madina,Shymkent,Home,Lamp,4,16336,0.15,Card
+94,2024-04-24,C089,Erke,Almaty,Clothes,T-shirt,3,47918,0.1,Card
+95,2024-05-23,C062,Arman,Semey,Electronics,Keyboard,1,40770,0.0,Cash
+96,2024-03-31,C076,Nurbek,Almaty,Beauty,Soap,5,35487,0.05,Cash
+97,2024-02-26,C116,Madi,Astana,Food,Juice,4,32443,0.1,Kaspi QR
+98,2024-02-28,C008,Asel,Shymkent,Clothes,Jacket,3,1619,0.1,Card
+99,2024-06-07,C060,Ruslan,Karaganda,Food,Juice,5,10438,0.05,Cash
+100,2024-05-01,C118,Ruslan,Astana,Food,Juice,3,35495,0.15,Cash
+101,2024-04-29,C085,Erke,Shymkent,Food,Juice,2,4151,0.0,Card
+102,2024-04-27,C064,Dias,Shymkent,Beauty,Cream,1,42636,0.0,Kaspi QR
+103,2024-05-08,C035,Alibek,Shymkent,Clothes,Sneakers,5,7637,0.0,Cash
+104,2024-04-26,C120,Aliya,Shymkent,Food,Cookies,1,12720,0.1,Kaspi QR
+105,2024-01-03,C056,Sanzhar,Astana,Beauty,Soap,4,30578,0.15,Kaspi QR
+106,2024-04-06,C040,Asel,Almaty,Electronics,USB Cable,1,21340,0.1,Kaspi QR
+107,2024-01-16,C120,Madina,Karaganda,Clothes,Cap,1,21989,0.0,Card
+108,2024-01-22,C036,Aliya,Karaganda,Home,Lamp,2,40500,0.0,Kaspi QR
+109,2024-03-28,C031,Aigerim,Karaganda,Home,Table,1,19431,0.05,Card
+110,2024-02-08,C118,Madi,Almaty,Electronics,Monitor,3,35230,0.15,Card
+111,2024-02-20,C062,Ayan,Shymkent,Beauty,Lipstick,3,25335,0.1,Kaspi QR
+112,2024-01-28,C118,Aliya,Shymkent,Home,Cup,5,20304,0.1,Card
+113,2024-03-15,C021,Asel,Aktau,Home,Lamp,4,29084,0.05,Cash
+114,2024-01-23,C114,Alibek,Karaganda,Clothes,Jeans,1,32097,0.15,Kaspi QR
+115,2024-05-02,C114,Dana,Shymkent,Clothes,Sneakers,3,12901,0.0,Kaspi QR
+116,2024-06-19,C042,Aliya,Semey,Beauty,Shampoo,5,6338,0.1,Kaspi QR
+117,2024-04-11,C038,Arman,Almaty,Food,Cookies,3,6685,0.05,Kaspi QR
+118,2024-06-28,C095,Madina,Semey,Food,Chocolate,5,23524,0.0,Kaspi QR
+119,2024-05-22,C011,Aigerim,Almaty,Clothes,Sneakers,5,48407,0.1,Cash
+120,2024-05-02,C006,Dana,Semey,Electronics,Keyboard,4,37863,0.05,Card
+121,2024-04-21,C072,Ruslan,Shymkent,Electronics,Mouse,3,11176,0.05,Cash
+122,2024-06-07,C020,Madina,Karaganda,Home,Chair,2,48339,0.05,Kaspi QR
+123,2024-06-16,C080,Alibek,Karaganda,Food,Chocolate,3,23880,0.15,Card
+124,2024-02-22,C105,Dana,Semey,Beauty,Perfume,3,40605,0.05,Cash
+125,2024-03-23,C037,Alibek,Shymkent,Clothes,Sneakers,4,9914,0.1,Card
+126,2024-03-13,C014,Anel,Shymkent,Electronics,Keyboard,4,43756,0.1,Cash
+127,2024-05-05,C017,Nurbek,Aktau,Beauty,Soap,4,30482,0.05,Card
+128,2024-04-25,C092,Sanzhar,Aktau,Electronics,Keyboard,1,4038,0.15,Kaspi QR
+129,2024-05-07,C029,Erke,Semey,Beauty,Shampoo,2,48236,0.0,Card
+130,2024-02-05,C044,Alibek,Semey,Food,Coffee,2,40260,0.05,Kaspi QR
+131,2024-04-13,C111,Madi,Almaty,Clothes,Cap,5,15782,0.15,Cash
+132,2024-01-07,C047,Arman,Almaty,Beauty,Lipstick,3,27313,0.0,Cash
+133,2024-04-17,C073,Aliya,Shymkent,Electronics,Monitor,3,31334,0.15,Kaspi QR
+134,2024-06-15,C025,Nurbek,Semey,Clothes,Sneakers,2,39875,0.1,Cash
+135,2024-06-26,C068,Aliya,Astana,Beauty,Perfume,5,14683,0.15,Cash
+136,2024-04-15,C105,Ruslan,Shymkent,Clothes,T-shirt,2,27002,0.1,Cash
+137,2024-05-13,C018,Ruslan,Astana,Food,Juice,1,14133,0.0,Card
+138,2024-01-26,C020,Arman,Shymkent,Electronics,USB Cable,3,41812,0.0,Card
+139,2024-01-15,C034,Alibek,Semey,Clothes,Jacket,5,29456,0.05,Kaspi QR
+140,2024-05-20,C048,Erke,Shymkent,Food,Juice,2,25684,0.1,Kaspi QR
+141,2024-04-25,C101,Arman,Semey,Beauty,Cream,5,5186,0.1,Kaspi QR
+142,2024-06-02,C031,Sanzhar,Karaganda,Beauty,Perfume,4,3818,0.0,Card
+143,2024-01-06,C043,Ruslan,Shymkent,Clothes,Cap,4,11758,0.15,Kaspi QR
+144,2024-06-06,C007,Alibek,Astana,Clothes,Jeans,3,12700,0.05,Kaspi QR
+145,2024-01-31,C004,Erke,Aktau,Food,Tea,2,48721,0.0,Kaspi QR
+146,2024-04-29,C065,Erke,Karaganda,Electronics,USB Cable,1,19626,0.1,Card
+147,2024-06-04,C022,Ruslan,Aktau,Electronics,USB Cable,5,2086,0.0,Kaspi QR
+148,2024-03-19,C036,Alibek,Karaganda,Home,Blanket,1,39647,0.0,Card
+149,2024-03-17,C019,Erke,Semey,Beauty,Perfume,3,27416,0.0,Cash
+150,2024-01-25,C042,Asel,Shymkent,Home,Lamp,5,8972,0.05,Card
+151,2024-01-13,C103,Ayan,Almaty,Food,Coffee,3,17038,0.0,Kaspi QR
+152,2024-06-25,C101,Dias,Shymkent,Beauty,Soap,3,29443,0.0,Kaspi QR
+153,2024-04-05,C010,Aigerim,Aktau,Electronics,USB Cable,5,12182,0.0,Cash
+154,2024-02-16,C091,Arman,Karaganda,Home,Chair,2,33677,0.05,Card
+155,2024-03-14,C073,Anel,Karaganda,Clothes,Sneakers,4,34743,0.0,Card
+156,2024-04-02,C052,Anel,Aktau,Food,Cookies,3,3360,0.05,Card
+157,2024-01-05,C087,Anel,Aktau,Beauty,Lipstick,1,23939,0.0,Card
+158,2024-02-23,C062,Erke,Karaganda,Food,Cookies,1,27411,0.15,Kaspi QR
+159,2024-05-03,C077,Anel,Shymkent,Electronics,Monitor,5,48155,0.1,Card
+160,2024-03-24,C119,Dias,Aktau,Electronics,USB Cable,3,29317,0.15,Kaspi QR
+161,2024-06-06,C080,Anel,Astana,Home,Lamp,5,33429,0.1,Card
+162,2024-02-15,C075,Dias,Almaty,Beauty,Cream,1,48845,0.05,Kaspi QR
+163,2024-04-18,C029,Ayan,Almaty,Food,Chocolate,2,41713,0.0,Card
+164,2024-06-07,C045,Dias,Shymkent,Electronics,USB Cable,1,28394,0.0,Card
+165,2024-02-03,C104,Dana,Karaganda,Food,Coffee,1,42400,0.15,Cash
+166,2024-06-23,C047,Erke,Karaganda,Beauty,Shampoo,1,28956,0.15,Card
+167,2024-01-11,C011,Dana,Astana,Beauty,Shampoo,5,15550,0.1,Cash
+168,2024-03-04,C085,Dana,Astana,Electronics,USB Cable,1,18313,0.15,Card
+169,2024-01-17,C068,Ruslan,Almaty,Clothes,T-shirt,4,5309,0.05,Card
+170,2024-04-16,C041,Ruslan,Astana,Food,Cookies,3,12905,0.15,Kaspi QR
+171,2024-06-11,C002,Erke,Semey,Electronics,USB Cable,4,25145,0.1,Card
+172,2024-01-11,C001,Madina,Shymkent,Clothes,Sneakers,5,22480,0.15,Kaspi QR
+173,2024-01-06,C084,Asel,Astana,Clothes,T-shirt,3,16833,0.15,Kaspi QR
+174,2024-06-29,C006,Ayan,Almaty,Electronics,Mouse,3,17701,0.1,Kaspi QR
+175,2024-06-03,C056,Nurbek,Astana,Clothes,Jeans,2,25253,0.05,Cash
+176,2024-02-20,C078,Madi,Astana,Beauty,Lipstick,5,25434,0.15,Kaspi QR
+177,2024-04-16,C004,Asel,Aktau,Clothes,Sneakers,5,6956,0.0,Cash
+178,2024-03-13,C102,Anel,Aktau,Clothes,Cap,5,16502,0.0,Cash
+179,2024-04-15,C113,Madina,Astana,Clothes,Jeans,4,18627,0.1,Card
+180,2024-02-08,C119,Madi,Almaty,Beauty,Perfume,1,17697,0.05,Card
+181,2024-05-04,C083,Erke,Karaganda,Electronics,USB Cable,4,37704,0.1,Cash
+182,2024-06-17,C080,Madina,Shymkent,Food,Coffee,5,2582,0.15,Cash
+183,2024-04-03,C059,Alibek,Karaganda,Electronics,Mouse,2,4643,0.0,Cash
+184,2024-06-13,C095,Madi,Karaganda,Electronics,Monitor,5,11860,0.15,Kaspi QR
+185,2024-06-01,C058,Aigerim,Almaty,Electronics,Monitor,5,35572,0.15,Kaspi QR
+186,2024-04-15,C009,Asel,Almaty,Beauty,Cream,1,10729,0.0,Card
+187,2024-01-06,C106,Dana,Semey,Food,Chocolate,4,27515,0.1,Card
+188,2024-05-11,C017,Nurbek,Almaty,Food,Coffee,2,41981,0.0,Kaspi QR
+189,2024-02-08,C096,Alibek,Semey,Food,Juice,2,20032,0.05,Card
+190,2024-04-18,C074,Aliya,Semey,Clothes,T-shirt,5,11466,0.05,Kaspi QR
+191,2024-01-29,C115,Dias,Karaganda,Electronics,Headphones,5,41315,0.15,Cash
+192,2024-04-24,C074,Nurbek,Aktau,Electronics,Monitor,5,13674,0.15,Cash
+193,2024-04-20,C096,Sanzhar,Aktau,Electronics,Keyboard,4,33750,0.0,Kaspi QR
+194,2024-04-02,C057,Sanzhar,Almaty,Food,Tea,3,48823,0.0,Card
+195,2024-02-15,C102,Aliya,Karaganda,Food,Juice,2,38010,0.15,Cash
+196,2024-01-20,C110,Ayan,Karaganda,Home,Lamp,2,7342,0.15,Cash
+197,2024-02-17,C007,Alibek,Shymkent,Beauty,Lipstick,3,23471,0.0,Cash
+198,2024-05-08,C031,Anel,Astana,Home,Table,3,17633,0.1,Card
+199,2024-01-07,C008,Aigerim,Karaganda,Beauty,Shampoo,2,48250,0.15,Card
+200,2024-04-05,C038,Madina,Aktau,Food,Cookies,2,3370,0.0,Kaspi QR
+201,2024-06-26,C106,Sanzhar,Shymkent,Clothes,Cap,3,33860,0.1,Kaspi QR
+202,2024-04-29,C046,Madina,Astana,Home,Lamp,2,20375,0.15,Kaspi QR
+203,2024-05-12,C007,Arman,Karaganda,Electronics,USB Cable,4,10535,0.05,Card
+204,2024-05-06,C007,Arman,Karaganda,Clothes,T-shirt,1,3922,0.15,Kaspi QR
+205,2024-06-14,C039,Aigerim,Shymkent,Clothes,Jeans,5,1688,0.0,Card
+206,2024-03-27,C026,Sanzhar,Shymkent,Clothes,Sneakers,3,19649,0.1,Card
+207,2024-02-26,C079,Nurbek,Semey,Food,Juice,1,36093,0.1,Card
+208,2024-01-10,C016,Madi,Aktau,Beauty,Soap,3,48240,0.05,Cash
+209,2024-05-10,C065,Ruslan,Aktau,Electronics,Keyboard,1,31706,0.1,Card
+210,2024-04-25,C001,Madi,Semey,Food,Chocolate,2,47278,0.0,Kaspi QR
+211,2024-06-24,C095,Aliya,Aktau,Clothes,Jacket,1,29259,0.05,Kaspi QR
+212,2024-01-15,C052,Sanzhar,Semey,Beauty,Perfume,2,14458,0.1,Kaspi QR
+213,2024-04-15,C109,Dana,Aktau,Clothes,Cap,1,30475,0.15,Card
+214,2024-02-13,C002,Madina,Almaty,Home,Blanket,2,29917,0.1,Card
+215,2024-03-08,C102,Aliya,Semey,Home,Chair,3,46233,0.1,Kaspi QR
+216,2024-06-28,C062,Alibek,Astana,Beauty,Lipstick,4,36197,0.15,Kaspi QR
+217,2024-02-07,C017,Madina,Karaganda,Beauty,Lipstick,2,40800,0.0,Cash
+218,2024-02-22,C077,Alibek,Shymkent,Food,Chocolate,1,37673,0.15,Kaspi QR
+219,2024-06-22,C064,Dana,Aktau,Home,Chair,4,47681,0.1,Kaspi QR
+220,2024-01-31,C054,Madina,Astana,Home,Chair,4,17537,0.05,Kaspi QR
+221,2024-04-06,C082,Alibek,Aktau,Home,Lamp,1,17873,0.05,Kaspi QR
+222,2024-02-02,C072,Erke,Karaganda,Clothes,Jacket,3,16974,0.1,Card
+223,2024-06-09,C065,Aigerim,Semey,Clothes,Jeans,2,5573,0.1,Kaspi QR
+224,2024-03-12,C062,Erke,Karaganda,Beauty,Shampoo,5,12222,0.15,Kaspi QR
+225,2024-05-10,C095,Aliya,Shymkent,Electronics,Keyboard,4,7272,0.15,Card
+226,2024-06-08,C120,Erke,Semey,Home,Table,3,4734,0.1,Card
+227,2024-01-01,C051,Alibek,Astana,Electronics,USB Cable,2,31012,0.1,Kaspi QR
+228,2024-06-16,C017,Aigerim,Semey,Beauty,Shampoo,3,31382,0.0,Kaspi QR
+229,2024-01-13,C110,Ayan,Shymkent,Home,Chair,5,11727,0.1,Cash
+230,2024-01-31,C049,Arman,Karaganda,Clothes,Jacket,1,45787,0.15,Card
+231,2024-03-16,C029,Anel,Astana,Clothes,Cap,1,32763,0.05,Kaspi QR
+232,2024-01-15,C056,Erke,Almaty,Home,Blanket,3,38545,0.1,Cash
+233,2024-05-20,C112,Madi,Astana,Beauty,Cream,3,14073,0.0,Card
+234,2024-03-18,C059,Arman,Almaty,Clothes,Cap,5,7040,0.0,Card
+235,2024-04-05,C048,Dias,Karaganda,Beauty,Shampoo,3,13751,0.0,Kaspi QR
+236,2024-01-27,C035,Madi,Shymkent,Food,Chocolate,3,48970,0.1,Card
+237,2024-06-26,C006,Asel,Karaganda,Electronics,USB Cable,1,23838,0.05,Cash
+238,2024-01-31,C011,Aliya,Semey,Home,Table,5,22265,0.1,Kaspi QR
+239,2024-01-27,C098,Asel,Semey,Electronics,Headphones,1,4499,0.05,Kaspi QR
+240,2024-06-02,C080,Aigerim,Aktau,Beauty,Lipstick,3,16569,0.1,Kaspi QR
+241,2024-01-30,C015,Ruslan,Semey,Home,Lamp,2,20397,0.0,Kaspi QR
+242,2024-03-28,C073,Nurbek,Almaty,Food,Juice,5,17254,0.0,Card
+243,2024-04-04,C072,Asel,Karaganda,Food,Chocolate,1,36009,0.15,Kaspi QR
+244,2024-01-21,C081,Erke,Almaty,Home,Lamp,4,35982,0.05,Cash
+245,2024-05-24,C070,Arman,Karaganda,Beauty,Perfume,4,10203,0.05,Card
+246,2024-02-13,C064,Madina,Shymkent,Home,Lamp,1,42436,0.05,Card
+247,2024-06-19,C084,Dana,Aktau,Beauty,Perfume,5,36694,0.05,Kaspi QR
+248,2024-04-30,C064,Arman,Aktau,Beauty,Soap,2,8018,0.15,Card
+249,2024-04-21,C087,Ruslan,Aktau,Electronics,Mouse,2,19603,0.1,Kaspi QR
+250,2024-05-11,C041,Nurbek,Astana,Electronics,Mouse,4,12505,0.0,Kaspi QR
+251,2024-03-06,C012,Ayan,Karaganda,Home,Table,1,12826,0.05,Card
+252,2024-01-31,C032,Asel,Semey,Food,Cookies,5,15694,0.15,Card
+253,2024-05-25,C068,Arman,Astana,Beauty,Perfume,2,38910,0.05,Cash
+254,2024-01-22,C097,Ayan,Astana,Clothes,T-shirt,5,11468,0.1,Kaspi QR
+255,2024-06-18,C011,Dana,Astana,Home,Lamp,2,11595,0.05,Kaspi QR
+256,2024-01-29,C074,Anel,Karaganda,Beauty,Soap,1,5454,0.15,Kaspi QR
+257,2024-03-01,C006,Nurbek,Almaty,Beauty,Cream,1,12401,0.05,Kaspi QR
+258,2024-03-16,C087,Alibek,Aktau,Electronics,Headphones,1,3671,0.1,Cash
+259,2024-01-21,C031,Ayan,Semey,Clothes,T-shirt,3,34560,0.1,Card
+260,2024-05-09,C042,Erke,Karaganda,Clothes,T-shirt,1,45909,0.1,Kaspi QR
+261,2024-03-15,C105,Anel,Aktau,Beauty,Perfume,2,45994,0.1,Cash
+262,2024-06-28,C007,Aigerim,Shymkent,Electronics,Mouse,1,7128,0.0,Cash
+263,2024-04-01,C033,Arman,Almaty,Beauty,Lipstick,5,15279,0.15,Cash
+264,2024-04-07,C076,Ruslan,Shymkent,Clothes,Sneakers,4,3088,0.05,Card
+265,2024-02-04,C069,Arman,Astana,Food,Tea,1,5304,0.05,Kaspi QR
+266,2024-03-24,C088,Dana,Shymkent,Clothes,Jacket,1,17668,0.0,Card
+267,2024-03-13,C079,Arman,Almaty,Food,Cookies,3,46857,0.0,Cash
+268,2024-05-22,C116,Nurbek,Semey,Beauty,Soap,5,1236,0.15,Kaspi QR
+269,2024-06-04,C112,Asel,Astana,Home,Blanket,3,43247,0.05,Card
+270,2024-06-11,C114,Nurbek,Semey,Beauty,Cream,4,39925,0.0,Card
+271,2024-01-10,C028,Aliya,Aktau,Food,Tea,3,44912,0.1,Cash
+272,2024-01-07,C029,Erke,Semey,Electronics,Keyboard,5,10692,0.05,Kaspi QR
+273,2024-02-09,C048,Ayan,Semey,Beauty,Perfume,4,33973,0.1,Kaspi QR
+274,2024-06-23,C061,Madina,Karaganda,Electronics,Keyboard,1,34948,0.0,Kaspi QR
+275,2024-03-14,C008,Madi,Astana,Home,Chair,4,30960,0.0,Kaspi QR
+276,2024-03-12,C103,Dias,Shymkent,Home,Lamp,1,33340,0.15,Kaspi QR
+277,2024-05-05,C057,Alibek,Shymkent,Clothes,Cap,2,46101,0.05,Card
+278,2024-03-27,C113,Arman,Astana,Electronics,Headphones,5,17980,0.0,Card
+279,2024-02-04,C082,Sanzhar,Shymkent,Electronics,Monitor,5,45124,0.0,Card
+280,2024-06-10,C009,Madi,Aktau,Electronics,USB Cable,1,4573,0.05,Kaspi QR
+281,2024-04-19,C050,Aigerim,Shymkent,Electronics,Mouse,1,11303,0.05,Cash
+282,2024-03-13,C061,Ayan,Semey,Electronics,Keyboard,4,15622,0.05,Card
+283,2024-05-23,C011,Anel,Karaganda,Clothes,Jeans,4,20247,0.1,Card
+284,2024-01-17,C112,Dana,Aktau,Beauty,Lipstick,1,22297,0.15,Cash
+285,2024-02-22,C039,Ayan,Semey,Clothes,Cap,4,36096,0.1,Cash
+286,2024-04-10,C119,Alibek,Karaganda,Home,Blanket,4,10630,0.15,Cash
+287,2024-06-02,C109,Dana,Karaganda,Food,Juice,5,48172,0.0,Kaspi QR
+288,2024-03-03,C019,Sanzhar,Semey,Home,Lamp,5,16584,0.0,Cash
+289,2024-03-16,C039,Nurbek,Aktau,Home,Lamp,4,37586,0.15,Kaspi QR
+290,2024-02-11,C009,Ayan,Aktau,Home,Cup,2,21820,0.0,Kaspi QR
+291,2024-03-30,C068,Dias,Aktau,Clothes,Cap,3,23390,0.15,Cash
+292,2024-02-13,C079,Aliya,Almaty,Electronics,Monitor,1,19696,0.15,Kaspi QR
+293,2024-01-13,C080,Ayan,Aktau,Food,Chocolate,1,41327,0.05,Card
+294,2024-03-11,C069,Madina,Almaty,Beauty,Shampoo,5,5586,0.1,Kaspi QR
+295,2024-01-18,C010,Dana,Astana,Beauty,Perfume,2,46394,0.15,Kaspi QR
+296,2024-02-02,C115,Ruslan,Almaty,Electronics,USB Cable,5,42022,0.1,Card
+297,2024-05-20,C032,Alibek,Aktau,Food,Chocolate,4,4886,0.0,Card
+298,2024-02-09,C070,Dias,Shymkent,Home,Cup,4,41573,0.15,Kaspi QR
+299,2024-04-16,C046,Madina,Astana,Food,Tea,2,24772,0.0,Card
+300,2024-01-01,C090,Erke,Aktau,Electronics,Mouse,2,36253,0.15,Kaspi QR
+301,2024-01-16,C045,Madi,Karaganda,Food,Tea,1,48966,0.1,Card
+302,2024-06-15,C076,Anel,Shymkent,Clothes,Jeans,2,46995,0.1,Cash
+303,2024-06-10,C098,Aigerim,Karaganda,Home,Cup,5,31941,0.1,Kaspi QR
+304,2024-05-05,C103,Madina,Karaganda,Clothes,Sneakers,2,49430,0.1,Cash
+305,2024-02-28,C067,Dias,Almaty,Beauty,Perfume,5,8757,0.0,Cash
+306,2024-04-22,C012,Aliya,Almaty,Clothes,Cap,5,28096,0.05,Kaspi QR
+307,2024-01-27,C075,Ruslan,Aktau,Home,Table,5,40091,0.05,Kaspi QR
+308,2024-02-15,C012,Erke,Almaty,Beauty,Lipstick,2,44873,0.05,Kaspi QR
+309,2024-04-17,C099,Nurbek,Karaganda,Beauty,Cream,4,26345,0.0,Card
+310,2024-06-03,C044,Arman,Karaganda,Electronics,Monitor,1,14515,0.1,Cash
+311,2024-01-15,C086,Sanzhar,Shymkent,Electronics,Keyboard,5,18296,0.0,Kaspi QR
+312,2024-06-14,C020,Sanzhar,Almaty,Electronics,Mouse,2,47008,0.0,Card
+313,2024-05-16,C062,Alibek,Astana,Clothes,Sneakers,2,48231,0.1,Card
+314,2024-04-01,C002,Aigerim,Shymkent,Home,Cup,4,23842,0.15,Card
+315,2024-03-16,C017,Dana,Almaty,Clothes,Jacket,3,13680,0.0,Kaspi QR
+316,2024-01-01,C015,Aigerim,Semey,Food,Tea,3,7497,0.0,Card
+317,2024-04-12,C116,Nurbek,Shymkent,Electronics,Headphones,4,15259,0.15,Cash
+318,2024-05-09,C043,Nurbek,Semey,Food,Cookies,2,42730,0.1,Kaspi QR
+319,2024-05-18,C085,Ruslan,Astana,Electronics,USB Cable,1,13867,0.0,Cash
+320,2024-05-17,C076,Sanzhar,Almaty,Food,Cookies,1,35761,0.15,Card
+321,2024-02-04,C020,Madi,Astana,Electronics,Mouse,4,28306,0.15,Kaspi QR
+322,2024-04-25,C080,Dana,Shymkent,Home,Chair,2,13263,0.0,Cash
+323,2024-03-22,C053,Sanzhar,Aktau,Clothes,Cap,5,24215,0.15,Card
+324,2024-03-30,C083,Asel,Shymkent,Beauty,Perfume,5,22738,0.0,Cash
+325,2024-05-21,C060,Aigerim,Almaty,Beauty,Perfume,1,48151,0.0,Cash
+326,2024-02-04,C062,Erke,Astana,Home,Lamp,5,28720,0.0,Kaspi QR
+327,2024-06-01,C075,Ayan,Karaganda,Food,Juice,5,49263,0.0,Cash
+328,2024-03-12,C022,Dana,Astana,Home,Cup,4,49470,0.0,Card
+329,2024-04-19,C073,Asel,Aktau,Clothes,T-shirt,3,21325,0.1,Cash
+330,2024-04-08,C006,Madina,Almaty,Food,Cookies,2,8714,0.05,Cash
+331,2024-01-19,C007,Arman,Almaty,Home,Chair,5,40023,0.15,Card
+332,2024-05-16,C080,Ayan,Aktau,Home,Blanket,2,42437,0.05,Kaspi QR
+333,2024-03-16,C040,Aigerim,Astana,Electronics,Keyboard,5,5813,0.1,Card
+334,2024-01-17,C043,Madi,Karaganda,Beauty,Soap,5,49614,0.05,Kaspi QR
+335,2024-01-02,C091,Dias,Shymkent,Home,Cup,3,2025,0.1,Kaspi QR
+336,2024-03-05,C012,Anel,Shymkent,Clothes,Jacket,2,33894,0.0,Card
+337,2024-06-21,C067,Ayan,Karaganda,Beauty,Shampoo,4,8696,0.0,Card
+338,2024-05-27,C069,Alibek,Karaganda,Electronics,Monitor,1,12979,0.0,Cash
+339,2024-03-15,C112,Sanzhar,Astana,Beauty,Soap,4,13916,0.05,Kaspi QR
+340,2024-06-04,C041,Alibek,Semey,Electronics,Mouse,5,30255,0.0,Card
+341,2024-04-12,C066,Madi,Almaty,Food,Cookies,5,30207,0.15,Card
+342,2024-06-08,C059,Ayan,Shymkent,Food,Coffee,4,18705,0.15,Kaspi QR
+343,2024-02-15,C116,Alibek,Astana,Home,Chair,5,24361,0.15,Kaspi QR
+344,2024-05-03,C051,Dias,Aktau,Clothes,Cap,1,8995,0.1,Kaspi QR
+345,2024-01-07,C031,Dana,Karaganda,Clothes,Jeans,4,42184,0.15,Kaspi QR
+346,2024-03-08,C014,Sanzhar,Astana,Electronics,Monitor,3,40604,0.0,Card
+347,2024-01-03,C108,Ruslan,Semey,Beauty,Perfume,3,17167,0.1,Kaspi QR
+348,2024-03-05,C102,Anel,Astana,Clothes,Jeans,5,3266,0.15,Cash
+349,2024-06-16,C059,Ayan,Shymkent,Clothes,T-shirt,1,44226,0.1,Card
+350,2024-04-11,C065,Aliya,Semey,Food,Coffee,4,7859,0.15,Cash
+351,2024-04-22,C042,Asel,Semey,Home,Cup,2,6583,0.05,Card
+352,2024-05-17,C063,Ayan,Semey,Electronics,Monitor,2,46500,0.05,Kaspi QR
+353,2024-04-05,C120,Alibek,Shymkent,Beauty,Cream,3,27547,0.1,Kaspi QR
+354,2024-05-08,C061,Ayan,Almaty,Beauty,Cream,1,30920,0.05,Cash
+355,2024-01-21,C086,Aigerim,Almaty,Home,Cup,1,44200,0.1,Card
+356,2024-04-02,C009,Arman,Semey,Food,Coffee,1,14880,0.1,Kaspi QR
+357,2024-06-04,C016,Anel,Semey,Electronics,Monitor,3,43917,0.0,Cash
+358,2024-03-05,C054,Aliya,Karaganda,Beauty,Cream,4,32908,0.15,Cash
+359,2024-04-08,C001,Anel,Karaganda,Clothes,T-shirt,4,25377,0.15,Card
+360,2024-05-18,C063,Nurbek,Shymkent,Home,Table,2,22182,0.05,Card
+361,2024-03-12,C040,Dana,Almaty,Food,Cookies,2,10775,0.15,Card
+362,2024-01-21,C010,Sanzhar,Semey,Electronics,Mouse,3,16397,0.0,Cash
+363,2024-06-26,C053,Erke,Karaganda,Home,Chair,5,47782,0.0,Cash
+364,2024-03-24,C078,Aliya,Shymkent,Electronics,Monitor,1,47696,0.05,Card
+365,2024-02-13,C042,Madina,Astana,Food,Tea,4,37119,0.05,Card
+366,2024-05-16,C073,Ruslan,Astana,Food,Chocolate,4,16143,0.05,Card
+367,2024-03-10,C118,Ruslan,Astana,Electronics,Keyboard,4,46670,0.15,Kaspi QR
+368,2024-03-03,C076,Arman,Semey,Food,Coffee,2,3770,0.15,Kaspi QR
+369,2024-05-24,C029,Madina,Karaganda,Beauty,Cream,3,37007,0.05,Cash
+370,2024-01-20,C065,Ayan,Almaty,Clothes,Jeans,3,48899,0.05,Card
+371,2024-05-28,C086,Anel,Shymkent,Beauty,Soap,3,34711,0.05,Kaspi QR
+372,2024-03-15,C088,Aliya,Aktau,Home,Table,2,13740,0.0,Cash
+373,2024-04-23,C024,Ayan,Karaganda,Clothes,Jacket,3,7010,0.1,Card
+374,2024-04-15,C034,Ruslan,Astana,Food,Juice,3,5861,0.0,Cash
+375,2024-04-20,C075,Alibek,Astana,Beauty,Lipstick,5,13990,0.1,Kaspi QR
+376,2024-02-17,C030,Arman,Karaganda,Beauty,Perfume,2,49375,0.15,Kaspi QR
+377,2024-01-06,C013,Sanzhar,Semey,Food,Chocolate,1,5631,0.05,Cash
+378,2024-06-05,C043,Arman,Astana,Food,Coffee,5,47953,0.1,Card
+379,2024-05-25,C074,Anel,Semey,Home,Chair,5,32593,0.1,Cash
+380,2024-04-11,C065,Asel,Karaganda,Home,Lamp,2,34354,0.05,Card
+381,2024-01-23,C019,Madi,Karaganda,Food,Tea,5,40635,0.15,Cash
+382,2024-04-13,C082,Madina,Shymkent,Home,Blanket,4,33563,0.0,Kaspi QR
+383,2024-04-13,C041,Aigerim,Semey,Home,Blanket,2,14745,0.05,Card
+384,2024-03-31,C061,Asel,Karaganda,Beauty,Cream,1,37646,0.1,Card
+385,2024-02-06,C110,Ruslan,Almaty,Home,Chair,5,15108,0.0,Cash
+386,2024-05-03,C043,Sanzhar,Semey,Food,Chocolate,4,28510,0.1,Kaspi QR
+387,2024-05-26,C107,Aigerim,Astana,Food,Chocolate,1,14081,0.1,Cash
+388,2024-01-09,C003,Erke,Almaty,Home,Chair,5,38076,0.0,Cash
+389,2024-06-29,C106,Aigerim,Shymkent,Clothes,T-shirt,4,14042,0.05,Cash
+390,2024-06-15,C050,Ayan,Astana,Beauty,Cream,2,49057,0.0,Cash
+391,2024-06-24,C013,Anel,Karaganda,Electronics,Headphones,5,41102,0.05,Card
+392,2024-01-04,C021,Anel,Karaganda,Clothes,Sneakers,4,40700,0.0,Card
+393,2024-04-17,C105,Madi,Karaganda,Electronics,Headphones,5,24148,0.1,Kaspi QR
+394,2024-01-02,C002,Sanzhar,Aktau,Electronics,Keyboard,3,35812,0.15,Card
+395,2024-05-24,C065,Alibek,Astana,Home,Cup,2,44770,0.1,Cash
+396,2024-03-16,C060,Aliya,Karaganda,Clothes,Jeans,5,31028,0.15,Cash
+397,2024-05-27,C097,Arman,Almaty,Clothes,Jeans,4,6751,0.15,Card
+398,2024-04-13,C046,Sanzhar,Shymkent,Electronics,USB Cable,2,1932,0.1,Card
+399,2024-04-27,C112,Dana,Aktau,Home,Chair,2,44420,0.1,Cash
+400,2024-05-15,C031,Ruslan,Aktau,Home,Blanket,2,21718,0.15,Cash
+401,2024-06-01,C083,Ruslan,Almaty,Beauty,Lipstick,4,6299,0.1,Kaspi QR
+402,2024-01-19,C036,Ruslan,Almaty,Home,Cup,4,4342,0.1,Cash
+403,2024-06-17,C082,Dana,Aktau,Clothes,Jeans,4,28466,0.15,Card
+404,2024-05-12,C025,Erke,Aktau,Electronics,Headphones,5,41061,0.05,Cash
+405,2024-02-26,C002,Aigerim,Astana,Food,Chocolate,2,41836,0.0,Cash
+406,2024-05-26,C079,Sanzhar,Almaty,Home,Blanket,2,21162,0.15,Card
+407,2024-05-25,C016,Aigerim,Shymkent,Food,Juice,1,9853,0.15,Kaspi QR
+408,2024-03-12,C097,Madina,Shymkent,Home,Table,2,7797,0.15,Card
+409,2024-05-23,C072,Aigerim,Astana,Food,Juice,2,20075,0.0,Cash
+410,2024-06-12,C064,Ayan,Karaganda,Electronics,Headphones,3,23632,0.15,Cash
+411,2024-02-17,C028,Erke,Semey,Electronics,Keyboard,2,10259,0.0,Cash
+412,2024-05-17,C017,Asel,Astana,Clothes,Jacket,2,4865,0.1,Cash
+413,2024-06-27,C077,Madi,Shymkent,Beauty,Lipstick,5,48340,0.0,Kaspi QR
+414,2024-02-20,C086,Dias,Almaty,Clothes,Jacket,2,10977,0.15,Cash
+415,2024-01-25,C035,Anel,Almaty,Food,Cookies,3,3376,0.15,Card
+416,2024-02-07,C047,Alibek,Karaganda,Home,Cup,3,28178,0.05,Kaspi QR
+417,2024-06-28,C090,Madi,Semey,Beauty,Lipstick,4,12292,0.05,Card
+418,2024-06-24,C080,Anel,Shymkent,Electronics,Keyboard,4,11098,0.0,Kaspi QR
+419,2024-04-12,C109,Madi,Karaganda,Beauty,Cream,2,41085,0.1,Kaspi QR
+420,2024-05-25,C100,Arman,Aktau,Food,Tea,1,29258,0.15,Card
+421,2024-02-24,C120,Asel,Aktau,Beauty,Lipstick,5,44963,0.0,Card
+422,2024-02-23,C076,Dias,Astana,Home,Chair,1,23492,0.05,Card
+423,2024-05-28,C010,Alibek,Almaty,Home,Lamp,4,13638,0.0,Kaspi QR
+424,2024-02-08,C114,Madina,Almaty,Food,Tea,5,49052,0.05,Kaspi QR
+425,2024-04-12,C002,Aigerim,Semey,Clothes,Cap,5,14771,0.05,Kaspi QR
+426,2024-06-23,C100,Aigerim,Astana,Clothes,Jacket,3,1237,0.0,Card
+427,2024-04-07,C074,Alibek,Semey,Home,Table,1,33773,0.05,Card
+428,2024-06-07,C003,Madina,Shymkent,Clothes,Cap,5,5496,0.15,Cash
+429,2024-02-15,C075,Dias,Almaty,Food,Coffee,3,38743,0.15,Cash
+430,2024-04-28,C106,Aigerim,Shymkent,Home,Table,1,28171,0.1,Kaspi QR
+431,2024-03-20,C062,Dana,Aktau,Beauty,Cream,5,49037,0.15,Kaspi QR
+432,2024-06-21,C041,Anel,Semey,Home,Cup,4,28816,0.1,Card
+433,2024-05-29,C057,Erke,Karaganda,Electronics,USB Cable,2,14273,0.1,Card
+434,2024-05-15,C021,Aigerim,Almaty,Beauty,Lipstick,5,45242,0.0,Cash
+435,2024-06-14,C105,Nurbek,Aktau,Food,Chocolate,1,37713,0.05,Cash
+436,2024-06-22,C002,Nurbek,Karaganda,Electronics,Monitor,5,26520,0.15,Cash
+437,2024-05-01,C082,Arman,Karaganda,Beauty,Soap,2,38918,0.1,Kaspi QR
+438,2024-01-11,C044,Aliya,Astana,Beauty,Cream,4,14921,0.0,Cash
+439,2024-05-17,C074,Sanzhar,Astana,Electronics,Mouse,1,7507,0.05,Cash
+440,2024-01-04,C107,Ayan,Astana,Clothes,Jacket,1,46297,0.15,Cash
+441,2024-02-22,C045,Erke,Shymkent,Electronics,Headphones,1,19280,0.15,Cash
+442,2024-01-08,C060,Arman,Astana,Food,Tea,1,33700,0.05,Cash
+443,2024-02-18,C005,Ruslan,Aktau,Beauty,Soap,1,4778,0.0,Card
+444,2024-01-11,C065,Nurbek,Astana,Home,Lamp,4,11185,0.05,Cash
+445,2024-04-12,C107,Madina,Almaty,Food,Chocolate,5,13414,0.0,Card
+446,2024-04-19,C102,Arman,Aktau,Home,Table,2,30947,0.1,Kaspi QR
+447,2024-06-04,C069,Ayan,Shymkent,Beauty,Shampoo,3,34279,0.1,Cash
+448,2024-01-27,C112,Anel,Almaty,Electronics,Headphones,3,2591,0.05,Cash
+449,2024-01-16,C073,Arman,Astana,Clothes,T-shirt,4,37030,0.05,Card
+450,2024-05-03,C117,Arman,Karaganda,Food,Juice,3,16458,0.1,Card
+451,2024-01-27,C114,Erke,Semey,Electronics,USB Cable,2,44312,0.1,Cash
+452,2024-03-02,C020,Anel,Astana,Clothes,T-shirt,5,38266,0.05,Cash
+453,2024-04-14,C099,Sanzhar,Astana,Beauty,Perfume,4,33993,0.15,Kaspi QR
+454,2024-01-30,C007,Aliya,Karaganda,Beauty,Perfume,1,49747,0.1,Cash
+455,2024-04-29,C077,Ayan,Karaganda,Clothes,Jacket,1,24244,0.1,Cash
+456,2024-03-08,C115,Aliya,Shymkent,Clothes,T-shirt,1,21808,0.15,Kaspi QR
+457,2024-05-11,C035,Asel,Shymkent,Home,Blanket,3,49860,0.05,Card
+458,2024-06-04,C099,Arman,Astana,Clothes,T-shirt,1,34821,0.0,Card
+459,2024-01-26,C009,Erke,Aktau,Beauty,Soap,1,42456,0.1,Cash
+460,2024-03-05,C039,Madi,Almaty,Clothes,Jacket,2,2735,0.0,Kaspi QR
+461,2024-05-13,C034,Dias,Astana,Food,Juice,2,8791,0.0,Kaspi QR
+462,2024-02-14,C056,Madina,Karaganda,Electronics,Headphones,1,21348,0.05,Kaspi QR
+463,2024-05-22,C073,Madi,Aktau,Food,Cookies,3,21482,0.1,Cash
+464,2024-05-22,C104,Sanzhar,Shymkent,Electronics,Monitor,3,2718,0.1,Kaspi QR
+465,2024-04-15,C074,Asel,Shymkent,Beauty,Cream,5,2933,0.0,Card
+466,2024-05-29,C085,Erke,Astana,Clothes,Sneakers,3,13837,0.15,Cash
+467,2024-01-23,C007,Anel,Karaganda,Food,Chocolate,5,27286,0.0,Card
+468,2024-02-05,C017,Anel,Almaty,Clothes,Cap,3,49914,0.05,Card
+469,2024-04-15,C071,Ayan,Aktau,Food,Coffee,2,49226,0.05,Cash
+470,2024-06-20,C118,Aigerim,Semey,Electronics,Headphones,2,26618,0.05,Kaspi QR
+471,2024-03-07,C106,Aigerim,Almaty,Food,Coffee,3,24504,0.1,Card
+472,2024-03-09,C004,Madi,Aktau,Home,Blanket,2,14128,0.0,Cash
+473,2024-04-10,C077,Aigerim,Almaty,Electronics,Headphones,3,30842,0.1,Cash
+474,2024-02-16,C008,Madi,Shymkent,Electronics,USB Cable,3,16516,0.05,Kaspi QR
+475,2024-03-20,C038,Ayan,Karaganda,Clothes,Jacket,4,1113,0.05,Kaspi QR
+476,2024-05-29,C100,Erke,Semey,Home,Chair,4,40147,0.1,Card
+477,2024-06-26,C042,Erke,Karaganda,Home,Blanket,3,44611,0.15,Kaspi QR
+478,2024-04-11,C074,Dias,Almaty,Beauty,Shampoo,1,42270,0.0,Kaspi QR
+479,2024-02-22,C120,Alibek,Semey,Home,Chair,2,48788,0.15,Cash
+480,2024-01-22,C025,Ayan,Astana,Beauty,Soap,1,1356,0.1,Cash
+481,2024-01-30,C008,Ayan,Aktau,Home,Lamp,5,41291,0.15,Kaspi QR
+482,2024-03-12,C007,Dana,Aktau,Home,Blanket,3,25006,0.1,Cash
+483,2024-03-10,C095,Ruslan,Karaganda,Food,Juice,4,28569,0.0,Card
+484,2024-01-09,C109,Ayan,Almaty,Clothes,T-shirt,1,23851,0.05,Cash
+485,2024-05-03,C114,Dana,Almaty,Clothes,T-shirt,1,39157,0.0,Cash
+486,2024-02-14,C008,Madina,Karaganda,Electronics,USB Cable,1,22147,0.1,Kaspi QR
+487,2024-05-17,C049,Ruslan,Astana,Home,Blanket,3,15994,0.05,Card
+488,2024-01-15,C112,Dias,Semey,Home,Cup,1,5435,0.15,Kaspi QR
+489,2024-03-12,C073,Ayan,Shymkent,Food,Cookies,5,14640,0.15,Kaspi QR
+490,2024-02-24,C052,Madina,Semey,Clothes,T-shirt,2,39077,0.05,Kaspi QR
+491,2024-01-11,C021,Sanzhar,Karaganda,Food,Coffee,4,21311,0.1,Card
+492,2024-02-07,C030,Sanzhar,Aktau,Food,Cookies,4,17283,0.15,Card
+493,2024-04-16,C068,Arman,Almaty,Beauty,Lipstick,1,48053,0.0,Card
+494,2024-03-01,C055,Aliya,Semey,Clothes,Jacket,1,31563,0.1,Kaspi QR
+495,2024-01-28,C011,Anel,Almaty,Food,Coffee,5,20268,0.15,Cash
+496,2024-05-01,C109,Arman,Shymkent,Electronics,Headphones,5,12267,0.0,Kaspi QR
+497,2024-01-09,C084,Dana,Aktau,Beauty,Cream,3,14143,0.05,Card
+498,2024-01-06,C039,Madi,Semey,Food,Cookies,2,16670,0.0,Card
+499,2024-04-01,C083,Arman,Karaganda,Electronics,USB Cable,4,12384,0.0,Kaspi QR
+500,2024-03-08,C100,Erke,Aktau,Beauty,Cream,5,49954,0.05,Card
+501,2024-01-10,C002,Erke,Aktau,Clothes,Jeans,3,24603,0.0,Card
+502,2024-05-21,C034,Dias,Astana,Electronics,USB Cable,2,17908,0.1,Kaspi QR
+503,2024-03-25,C001,Anel,Astana,Home,Lamp,2,41491,0.15,Cash
+504,2024-02-02,C050,Aigerim,Astana,Home,Blanket,2,15466,0.0,Card
+505,2024-03-21,C107,Aigerim,Shymkent,Home,Lamp,1,36218,0.1,Cash
+506,2024-04-07,C089,Ruslan,Almaty,Beauty,Perfume,1,44247,0.05,Card
+507,2024-01-02,C048,Alibek,Astana,Clothes,T-shirt,5,32633,0.15,Card
+508,2024-02-18,C016,Aigerim,Shymkent,Beauty,Shampoo,2,48129,0.1,Kaspi QR
+509,2024-05-06,C037,Anel,Shymkent,Home,Chair,2,7210,0.05,Card
+510,2024-04-19,C112,Arman,Semey,Clothes,Jacket,3,28003,0.1,Card
+511,2024-04-12,C104,Madina,Shymkent,Clothes,Jacket,2,20900,0.15,Card
+512,2024-02-25,C028,Anel,Aktau,Clothes,Jacket,1,28726,0.15,Cash
+513,2024-03-16,C055,Madi,Shymkent,Home,Blanket,5,45011,0.15,Cash
+514,2024-05-13,C050,Sanzhar,Karaganda,Electronics,Keyboard,3,45906,0.05,Card
+515,2024-02-27,C103,Erke,Astana,Electronics,Keyboard,5,44659,0.0,Card
+516,2024-04-01,C081,Alibek,Almaty,Clothes,Sneakers,4,23098,0.05,Card
+517,2024-06-27,C075,Anel,Karaganda,Electronics,Headphones,5,1885,0.05,Kaspi QR
+518,2024-05-15,C087,Madi,Semey,Beauty,Soap,5,6048,0.05,Cash
+519,2024-03-01,C082,Alibek,Karaganda,Home,Chair,4,13634,0.05,Card
+520,2024-02-29,C018,Erke,Aktau,Home,Blanket,1,37548,0.15,Kaspi QR
+521,2024-03-28,C027,Asel,Shymkent,Beauty,Shampoo,4,34653,0.05,Card
+522,2024-05-08,C096,Alibek,Astana,Food,Chocolate,4,34551,0.1,Kaspi QR
+523,2024-01-31,C074,Dias,Semey,Food,Cookies,2,22841,0.05,Kaspi QR
+524,2024-05-27,C042,Aliya,Astana,Home,Chair,5,11893,0.0,Cash
+525,2024-03-25,C107,Erke,Almaty,Food,Tea,4,12470,0.1,Card
+526,2024-02-06,C040,Madina,Shymkent,Clothes,T-shirt,1,6617,0.15,Kaspi QR
+527,2024-05-17,C075,Madina,Astana,Food,Juice,1,48287,0.05,Card
+528,2024-02-02,C072,Ruslan,Karaganda,Electronics,USB Cable,5,4671,0.05,Kaspi QR
+529,2024-03-27,C119,Aigerim,Almaty,Beauty,Soap,5,48448,0.0,Cash
+530,2024-05-05,C099,Madina,Aktau,Electronics,USB Cable,4,4831,0.15,Card
+531,2024-04-11,C046,Dana,Semey,Food,Coffee,5,26340,0.1,Kaspi QR
+532,2024-02-19,C067,Dana,Shymkent,Food,Chocolate,2,38306,0.0,Cash
+533,2024-01-29,C113,Erke,Karaganda,Beauty,Shampoo,2,11367,0.15,Cash
+534,2024-01-17,C072,Erke,Semey,Electronics,Monitor,4,34827,0.1,Card
+535,2024-05-19,C102,Dana,Semey,Food,Cookies,1,4894,0.1,Cash
+536,2024-01-07,C063,Ruslan,Aktau,Clothes,Sneakers,5,10109,0.05,Card
+537,2024-06-16,C004,Arman,Astana,Home,Table,4,16242,0.15,Cash
+538,2024-02-19,C059,Dana,Shymkent,Electronics,Mouse,5,41049,0.05,Cash
+539,2024-03-14,C025,Aigerim,Semey,Electronics,USB Cable,5,36440,0.0,Cash
+540,2024-04-29,C059,Erke,Astana,Home,Blanket,2,33479,0.0,Card
+541,2024-06-28,C079,Dana,Astana,Food,Coffee,1,21080,0.15,Card
+542,2024-01-05,C021,Asel,Karaganda,Home,Cup,4,21101,0.1,Cash
+543,2024-06-17,C066,Sanzhar,Almaty,Beauty,Lipstick,4,34691,0.15,Cash
+544,2024-04-20,C007,Aliya,Astana,Electronics,USB Cable,1,11004,0.05,Cash
+545,2024-03-05,C017,Dias,Aktau,Food,Chocolate,1,49548,0.15,Cash
+546,2024-05-31,C114,Dias,Astana,Home,Table,5,5000,0.1,Kaspi QR
+547,2024-01-13,C028,Nurbek,Aktau,Clothes,T-shirt,3,15052,0.0,Card
+548,2024-01-12,C088,Dias,Semey,Beauty,Shampoo,3,39800,0.0,Card
+549,2024-04-09,C002,Madi,Astana,Food,Coffee,1,6046,0.1,Cash
+550,2024-06-04,C100,Erke,Karaganda,Beauty,Shampoo,4,10043,0.15,Card
+551,2024-03-15,C060,Ruslan,Semey,Food,Tea,2,44805,0.05,Kaspi QR
+552,2024-05-22,C054,Asel,Almaty,Electronics,Keyboard,2,3083,0.15,Kaspi QR
+553,2024-01-15,C119,Dana,Semey,Beauty,Lipstick,4,48915,0.15,Card
+554,2024-02-19,C047,Madi,Almaty,Home,Lamp,3,21018,0.05,Kaspi QR
+555,2024-03-09,C039,Arman,Shymkent,Clothes,Jeans,5,8732,0.0,Cash
+556,2024-04-08,C105,Arman,Astana,Electronics,Headphones,4,24205,0.05,Kaspi QR
+557,2024-03-26,C023,Anel,Almaty,Electronics,Monitor,3,26689,0.15,Card
+558,2024-01-27,C012,Alibek,Aktau,Electronics,Monitor,1,38531,0.05,Cash
+559,2024-06-29,C100,Madina,Shymkent,Food,Cookies,2,14048,0.1,Cash
+560,2024-04-27,C039,Sanzhar,Almaty,Beauty,Soap,5,23999,0.0,Kaspi QR
+561,2024-06-25,C113,Alibek,Almaty,Clothes,Jacket,1,34211,0.1,Card
+562,2024-05-30,C039,Dias,Semey,Beauty,Cream,2,1243,0.1,Cash
+563,2024-03-29,C028,Nurbek,Aktau,Home,Table,4,16702,0.15,Kaspi QR
+564,2024-04-08,C107,Dias,Almaty,Electronics,Mouse,5,44556,0.1,Cash
+565,2024-06-12,C001,Madi,Shymkent,Electronics,Mouse,2,42573,0.0,Kaspi QR
+566,2024-05-26,C085,Alibek,Semey,Clothes,Jacket,5,2425,0.1,Kaspi QR
+567,2024-04-23,C098,Aliya,Semey,Food,Juice,3,24072,0.15,Cash
+568,2024-05-08,C003,Arman,Astana,Home,Cup,1,36648,0.05,Cash
+569,2024-02-21,C088,Dana,Semey,Home,Blanket,3,32407,0.1,Card
+570,2024-02-01,C058,Alibek,Astana,Electronics,Monitor,5,42940,0.1,Kaspi QR
+571,2024-03-22,C008,Sanzhar,Shymkent,Food,Chocolate,2,34389,0.15,Cash
+572,2024-05-11,C085,Sanzhar,Aktau,Food,Tea,3,23741,0.1,Kaspi QR
+573,2024-03-18,C025,Madi,Semey,Clothes,T-shirt,3,37033,0.05,Kaspi QR
+574,2024-05-06,C080,Sanzhar,Shymkent,Beauty,Soap,2,6308,0.1,Kaspi QR
+575,2024-06-03,C082,Madina,Semey,Beauty,Perfume,3,20971,0.0,Card
+576,2024-04-25,C072,Dana,Aktau,Home,Blanket,4,34362,0.0,Card
+577,2024-04-11,C063,Alibek,Almaty,Food,Juice,3,44513,0.05,Card
+578,2024-03-24,C092,Aliya,Karaganda,Beauty,Shampoo,3,18571,0.05,Card
+579,2024-06-28,C055,Erke,Almaty,Beauty,Lipstick,1,6919,0.1,Cash
+580,2024-06-03,C062,Aliya,Aktau,Home,Blanket,5,30256,0.1,Kaspi QR
+581,2024-02-18,C093,Erke,Aktau,Clothes,Jacket,2,19773,0.1,Card
+582,2024-06-26,C040,Aliya,Astana,Home,Table,3,37127,0.15,Cash
+583,2024-02-15,C009,Arman,Aktau,Beauty,Soap,5,46664,0.15,Card
+584,2024-03-03,C093,Aigerim,Shymkent,Electronics,Mouse,3,14862,0.1,Card
+585,2024-04-03,C019,Dana,Karaganda,Beauty,Cream,3,29947,0.1,Cash
+586,2024-02-21,C035,Aigerim,Astana,Clothes,Sneakers,2,34270,0.0,Kaspi QR
+587,2024-01-28,C106,Madi,Almaty,Clothes,Sneakers,3,42946,0.0,Kaspi QR
+588,2024-05-03,C004,Alibek,Semey,Electronics,Mouse,2,3361,0.05,Kaspi QR
+589,2024-05-29,C077,Sanzhar,Astana,Food,Juice,4,15710,0.15,Kaspi QR
+590,2024-06-12,C034,Madina,Karaganda,Home,Lamp,1,27092,0.05,Card
+591,2024-01-16,C119,Ayan,Aktau,Home,Lamp,2,24770,0.15,Card
+592,2024-04-01,C043,Dana,Karaganda,Electronics,Monitor,4,9419,0.05,Card
+593,2024-03-08,C106,Dias,Shymkent,Electronics,Mouse,1,19094,0.15,Kaspi QR
+594,2024-01-26,C042,Asel,Shymkent,Clothes,Jacket,5,22929,0.0,Kaspi QR
+595,2024-03-09,C103,Asel,Aktau,Home,Cup,2,21019,0.15,Cash
+596,2024-01-26,C088,Asel,Shymkent,Electronics,Monitor,2,32514,0.05,Cash
+597,2024-03-11,C019,Madi,Aktau,Electronics,USB Cable,4,17582,0.05,Kaspi QR
+598,2024-03-20,C104,Asel,Semey,Beauty,Cream,1,12705,0.05,Cash
+599,2024-01-31,C007,Arman,Aktau,Home,Chair,5,21624,0.1,Cash
+600,2024-01-05,C103,Madina,Karaganda,Food,Tea,3,43157,0.1,Cash
+601,2024-02-25,C102,Nurbek,Astana,Electronics,Headphones,3,31771,0.15,Kaspi QR
+602,2024-06-25,C108,Dias,Karaganda,Electronics,USB Cable,5,2569,0.0,Kaspi QR
+603,2024-05-25,C058,Aigerim,Semey,Beauty,Soap,3,25791,0.0,Kaspi QR
+604,2024-06-13,C076,Madi,Astana,Clothes,Jacket,3,3269,0.05,Cash
+605,2024-02-14,C052,Sanzhar,Shymkent,Food,Tea,4,37327,0.1,Cash
+606,2024-01-02,C077,Nurbek,Aktau,Food,Coffee,5,3604,0.15,Card
+607,2024-04-19,C095,Aigerim,Karaganda,Home,Chair,1,29360,0.15,Cash
+608,2024-02-08,C024,Dias,Karaganda,Beauty,Soap,2,8894,0.05,Card
+609,2024-02-01,C034,Erke,Semey,Home,Table,5,36128,0.1,Cash
+610,2024-04-30,C056,Anel,Karaganda,Home,Chair,5,18829,0.0,Cash
+611,2024-06-13,C107,Alibek,Astana,Beauty,Perfume,1,18077,0.05,Kaspi QR
+612,2024-04-20,C020,Sanzhar,Aktau,Home,Chair,1,36692,0.1,Cash
+613,2024-04-25,C002,Anel,Karaganda,Beauty,Cream,2,46168,0.15,Card
+614,2024-05-23,C081,Aigerim,Karaganda,Home,Cup,1,39516,0.0,Card
+615,2024-02-18,C077,Anel,Shymkent,Home,Blanket,5,29875,0.1,Kaspi QR
+616,2024-04-15,C013,Madi,Shymkent,Clothes,Jeans,2,45417,0.0,Kaspi QR
+617,2024-06-27,C067,Sanzhar,Shymkent,Food,Tea,2,39162,0.15,Cash
+618,2024-06-17,C014,Erke,Semey,Home,Cup,4,7476,0.15,Card
+619,2024-05-19,C029,Sanzhar,Aktau,Clothes,Jacket,1,1083,0.1,Kaspi QR
+620,2024-03-31,C067,Arman,Karaganda,Home,Chair,2,41822,0.0,Kaspi QR
+621,2024-05-29,C062,Asel,Shymkent,Food,Juice,2,21717,0.05,Cash
+622,2024-03-10,C018,Sanzhar,Semey,Electronics,Mouse,4,35258,0.15,Kaspi QR
+623,2024-02-06,C101,Sanzhar,Shymkent,Electronics,Keyboard,4,16384,0.0,Kaspi QR
+624,2024-01-21,C109,Anel,Almaty,Food,Tea,1,31719,0.0,Kaspi QR
+625,2024-06-17,C113,Ruslan,Karaganda,Beauty,Shampoo,3,13395,0.15,Card
+626,2024-05-13,C110,Erke,Shymkent,Clothes,Jacket,2,42157,0.1,Kaspi QR
+627,2024-05-04,C054,Erke,Shymkent,Food,Juice,3,44756,0.1,Card
+628,2024-05-01,C049,Aliya,Semey,Food,Coffee,3,44344,0.15,Cash
+629,2024-01-15,C023,Asel,Astana,Beauty,Soap,5,22971,0.15,Card
+630,2024-04-17,C042,Nurbek,Astana,Electronics,Mouse,5,12595,0.05,Card
+631,2024-04-05,C072,Anel,Shymkent,Food,Chocolate,3,35883,0.15,Cash
+632,2024-02-12,C073,Asel,Karaganda,Clothes,Sneakers,3,30288,0.05,Kaspi QR
+633,2024-06-11,C105,Ruslan,Aktau,Food,Tea,1,29422,0.1,Cash
+634,2024-04-23,C046,Anel,Semey,Food,Chocolate,3,10409,0.15,Cash
+635,2024-06-22,C084,Nurbek,Semey,Food,Chocolate,2,40339,0.0,Cash
+636,2024-05-31,C116,Alibek,Semey,Electronics,Keyboard,1,24826,0.05,Cash
+637,2024-05-06,C024,Madi,Almaty,Home,Blanket,4,19668,0.1,Card
+638,2024-02-11,C109,Ruslan,Almaty,Food,Cookies,3,18643,0.15,Cash
+639,2024-03-30,C067,Dias,Astana,Clothes,Cap,2,29530,0.15,Cash
+640,2024-04-10,C073,Asel,Shymkent,Food,Chocolate,1,35192,0.0,Cash
+641,2024-01-13,C115,Aliya,Shymkent,Electronics,Monitor,4,20370,0.0,Cash
+642,2024-04-01,C083,Anel,Shymkent,Food,Chocolate,3,32331,0.05,Cash
+643,2024-02-27,C112,Aliya,Shymkent,Food,Tea,1,18583,0.15,Kaspi QR
+644,2024-02-08,C071,Arman,Astana,Clothes,T-shirt,5,27480,0.0,Kaspi QR
+645,2024-02-02,C020,Ruslan,Semey,Electronics,Mouse,3,47209,0.15,Card
+646,2024-06-29,C050,Aigerim,Astana,Beauty,Lipstick,3,37876,0.05,Card
+647,2024-03-31,C029,Erke,Shymkent,Beauty,Perfume,4,10625,0.0,Cash
+648,2024-04-04,C018,Aigerim,Shymkent,Food,Tea,3,20717,0.15,Cash
+649,2024-04-01,C005,Dana,Aktau,Clothes,Jeans,4,45740,0.15,Kaspi QR
+650,2024-03-17,C055,Asel,Semey,Food,Chocolate,3,24588,0.1,Kaspi QR
+651,2024-05-07,C094,Madina,Semey,Beauty,Soap,3,44708,0.15,Kaspi QR
+652,2024-03-01,C020,Arman,Almaty,Home,Chair,2,43723,0.05,Cash
+653,2024-05-31,C035,Erke,Karaganda,Electronics,Headphones,1,27022,0.1,Cash
+654,2024-01-21,C105,Arman,Shymkent,Home,Chair,3,28122,0.15,Cash
+655,2024-02-28,C079,Erke,Shymkent,Clothes,Sneakers,3,42315,0.1,Cash
+656,2024-05-20,C054,Dias,Semey,Electronics,Mouse,2,6058,0.05,Card
+657,2024-02-05,C093,Dana,Karaganda,Electronics,Mouse,3,7284,0.1,Kaspi QR
+658,2024-01-23,C115,Madi,Astana,Electronics,USB Cable,2,24583,0.15,Card
+659,2024-06-17,C024,Sanzhar,Astana,Electronics,Monitor,4,47890,0.15,Card
+660,2024-04-30,C074,Erke,Astana,Home,Cup,3,31699,0.0,Cash
+661,2024-05-12,C057,Dias,Semey,Home,Blanket,5,18439,0.15,Cash
+662,2024-06-20,C007,Madina,Astana,Food,Tea,3,12312,0.0,Cash
+663,2024-05-24,C074,Asel,Shymkent,Beauty,Shampoo,1,23171,0.0,Kaspi QR
+664,2024-06-18,C043,Nurbek,Shymkent,Home,Cup,5,23149,0.15,Kaspi QR
+665,2024-06-06,C046,Madina,Karaganda,Clothes,Sneakers,3,32760,0.1,Card
+666,2024-02-20,C081,Ruslan,Karaganda,Food,Coffee,1,24672,0.1,Cash
+667,2024-05-15,C047,Sanzhar,Karaganda,Beauty,Shampoo,3,26988,0.05,Card
+668,2024-03-14,C061,Ruslan,Shymkent,Home,Cup,1,47482,0.1,Kaspi QR
+669,2024-02-27,C108,Madi,Astana,Electronics,USB Cable,2,23341,0.0,Kaspi QR
+670,2024-06-20,C051,Ruslan,Astana,Beauty,Shampoo,3,32745,0.15,Kaspi QR
+671,2024-03-29,C045,Madi,Astana,Home,Lamp,5,19694,0.0,Card
+672,2024-02-05,C064,Nurbek,Almaty,Clothes,Cap,2,27836,0.05,Kaspi QR
+673,2024-03-22,C107,Aliya,Astana,Beauty,Cream,5,43579,0.0,Card
+674,2024-05-01,C111,Aigerim,Astana,Food,Cookies,5,17330,0.0,Kaspi QR
+675,2024-06-20,C052,Ruslan,Aktau,Food,Tea,1,5798,0.1,Kaspi QR
+676,2024-01-16,C042,Alibek,Astana,Food,Coffee,3,28883,0.0,Cash
+677,2024-02-18,C050,Dias,Shymkent,Food,Juice,5,14709,0.05,Cash
+678,2024-04-19,C081,Ayan,Shymkent,Home,Cup,3,28476,0.1,Kaspi QR
+679,2024-05-19,C048,Dana,Karaganda,Clothes,Jeans,1,39670,0.0,Card
+680,2024-03-21,C090,Dana,Semey,Beauty,Lipstick,5,32483,0.1,Cash
+681,2024-03-23,C064,Alibek,Karaganda,Beauty,Shampoo,5,44016,0.1,Card
+682,2024-05-26,C045,Arman,Aktau,Home,Table,3,29534,0.0,Kaspi QR
+683,2024-01-17,C088,Dana,Aktau,Home,Table,5,15308,0.15,Kaspi QR
+684,2024-01-15,C115,Madina,Semey,Clothes,Cap,5,31041,0.1,Cash
+685,2024-03-06,C058,Madina,Astana,Home,Chair,5,12554,0.0,Kaspi QR
+686,2024-06-15,C098,Asel,Shymkent,Food,Tea,4,33172,0.1,Card
+687,2024-06-22,C108,Nurbek,Shymkent,Home,Cup,1,37227,0.05,Kaspi QR
+688,2024-01-09,C085,Asel,Astana,Clothes,Sneakers,2,45807,0.05,Kaspi QR
+689,2024-06-20,C073,Arman,Karaganda,Home,Cup,5,43823,0.1,Kaspi QR
+690,2024-01-31,C016,Dias,Aktau,Home,Cup,2,15841,0.1,Kaspi QR
+691,2024-04-28,C030,Aliya,Semey,Food,Cookies,1,9252,0.05,Kaspi QR
+692,2024-05-14,C021,Dana,Semey,Home,Blanket,1,4214,0.05,Cash
+693,2024-05-09,C080,Aliya,Semey,Clothes,Jacket,2,5747,0.1,Card
+694,2024-03-31,C059,Madi,Astana,Beauty,Lipstick,3,19179,0.1,Cash
+695,2024-02-17,C006,Dias,Shymkent,Food,Cookies,1,1957,0.1,Card
+696,2024-01-26,C111,Ruslan,Semey,Beauty,Soap,2,39587,0.0,Cash
+697,2024-02-18,C084,Madi,Shymkent,Food,Juice,4,28219,0.15,Cash
+698,2024-03-22,C076,Nurbek,Aktau,Clothes,Jeans,5,42336,0.1,Card
+699,2024-06-02,C053,Madina,Almaty,Home,Blanket,3,1762,0.05,Cash
+700,2024-02-17,C062,Arman,Karaganda,Electronics,Keyboard,2,17070,0.1,Kaspi QR
